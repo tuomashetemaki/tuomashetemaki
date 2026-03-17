@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<title>Salainen viesti</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 100px;
+}
+#secret {
+  display: none;
+  margin-top: 20px;
+  font-size: 20px;
+}
+</style>
+</head>
+<body>
+
+<h2>Syötä salasana nähdäksesi viestin</h2>
+
+<input type="password" id="password" placeholder="Salasana">
+<button onclick="checkPassword()">Avaa</button>
+
+<div id="secret">
+  <p>Pääsiäismuna on piilotettu robottipuvun sisään. 🎉</p>
+</div>
+
+<script>
+function checkPassword() {
+  var password = document.getElementById("password").value;
+  if(password === "pupuperhe") {
+    document.getElementById("secret").style.display = "block";
+  } else {
+    alert("Väärä salasana!");
+  }
+}
+</script>
+
+</body>
+</html>
